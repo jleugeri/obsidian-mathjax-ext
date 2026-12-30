@@ -1,0 +1,11 @@
+MathJax Extensions for Obsidian
+Copyright 2026 Johannes Leugering
+Licensed under the Apache License, Version 2.0.
+
+This plugin includes:
+
+- siunitx-pcc, https://github.com/limefrogyank/siunitx-pcc, Apache License 2.0.
+  Modified: evaluate-expression is refused instead of calling eval, and the symbols for micro, bit,
+  arcminute and arcsecond are changed.
+- The begingroup extension of MathJax 4.1.3, https://github.com/mathjax/MathJax, Apache License 2.0.
+  Not modified.

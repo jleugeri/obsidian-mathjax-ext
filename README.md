@@ -35,3 +35,7 @@ repository is on GitHub and has a release (`npm version patch`, then `git push -
 
 The packages are in `vendor`. To add one, put its file there and add an entry to `PACKAGES` in
 `src/main.ts`. It must be made for MathJax 4, the version in Obsidian 1.16.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE). The bundled packages and their changes are listed in [NOTICE](NOTICE).

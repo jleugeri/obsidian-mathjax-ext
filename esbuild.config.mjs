@@ -29,10 +29,14 @@ const patchSiunitx = {
 	},
 };
 
+// Releases contain only main.js and manifest.json, so the notices and the license go into main.js.
+const banner = `/*!\n${await readFile('NOTICE', 'utf8')}\n${await readFile('LICENSE', 'utf8')}*/`;
+
 const prod = process.argv[2] === 'production';
 const context = await esbuild.context({
 	entryPoints: ['src/main.ts'],
 	bundle: true,
+	banner: { js: banner },
 	external: ['obsidian'],
 	plugins: [patchSiunitx],
 	format: 'cjs',
