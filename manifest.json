@@ -1,0 +1,9 @@
+{
+	"id": "mathjax-ext",
+	"name": "MathJax Extensions",
+	"version": "0.1.0",
+	"minAppVersion": "1.16.2",
+	"description": "Units with siunitx, local macros and a preamble for formulas.",
+	"author": "Johannes Leugering",
+	"isDesktopOnly": false
+}
